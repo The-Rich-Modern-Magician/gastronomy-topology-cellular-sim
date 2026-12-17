@@ -18,3 +18,5 @@ runghc CellularMatrixSim.hs
 
 # Or compile with optimizations
 ghc -O2 CellularMatrixSim.hs && ./CellularMatrixSim
+
+https://dev.to/therichmodernmagician/gastronomy-topology-02-why-biological-systems-reject-flattened-streams-encapsulated-cellular-8g6
